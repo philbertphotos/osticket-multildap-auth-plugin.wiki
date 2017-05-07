@@ -1,4 +1,4 @@
-* * -Sync Schedule uses PHP strtotime function to convert plain text to time check examples 
+*Sync Schedule uses PHP strtotime function to convert plain text to time check examples 
 * * -Set schedule based on string examples: "+10 minutes", "+1 hour", "+1 day", "next Thursday", "+1 week", "weekdays 1AM", "+2 weekends", "+2 days", "4 hours", "10 September 2000"'
 * * -Enable Sync Reports: Enables reports to be emailed to you
 * * -From Email address from internal OS ticket system
