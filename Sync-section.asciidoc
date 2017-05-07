@@ -3,7 +3,8 @@
 * Enable Sync Reports: Enables reports to be emailed to you
 * From Email address from internal OS ticket system
 * Report address: Add email address to send the report to 
-* List the LDAP attributes to use: add the LDAP attributes to want to sync (must be created in contact Forms
+* List the LDAP attributes to use: add the LDAP attributes to want to sync
+* Sync Map: match ldap attribute to osticket attribute (must match custom form)
 * LDAP Sync Filter: General LDAP filter
 ![Sync Section](http://osticket.com/forum/uploads/FileUpload/c3/492f248dc693a65b0494c9461f3aff.png)
 ***
