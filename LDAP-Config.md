@@ -1,1 +1,4 @@
-![LDAP Config](https://camo.githubusercontent.com/14e8826e407d5bcd804d5067de6ecb49b4fc498c/687474703a2f2f6f737469636b65742e636f6d2f666f72756d2f75706c6f6164732f46696c6555706c6f61642f32392f6538376464613038386537376432626434393766323262383239383965372e706e67)
+All values MUST be separated by a semicolon ";"
+The servers for example should be separated by a semicolon and then a carriage return for the other LDAP service
+
+![LDAP Config Example](http://osticket.com/forum/uploads/FileUpload/25/721454d41a5d02335570dc6db6eb59.png)
